@@ -1,6 +1,10 @@
 ### [key-networks/ztncui]汉化及一键安装ZtnCui控制器 - ZeroTier根节点服务端:
 ---
 
+# 2026-12-08
+- 本项目已不适合使用, 如有需求, 可尝试Docker版.
+- Docker版仓库地址: [ztncui-zerotier-aio](https://github.com/SDHL-App/ztncui-zerotier-aio)
+
 # 适配Debian10.10 / 10.13:
 - 全自动安装
 - 自动识别主机系统
